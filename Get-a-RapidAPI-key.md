@@ -1,10 +1,8 @@
 # Get a RapidAPI key for OBS-Multi-RTMP
 
-Use this guide to subscribe to **TikTok LIVE Studio API Signer** and copy the RapidAPI key required by OBS-Multi-RTMP's **LIVE Studio / Mobile** connections. Follow **steps 1–7**, then [Use your RapidAPI key in OBS-Multi-RTMP](Set-up-RapidAPI-in-OBS) to save it in OBS.
+Use this guide to subscribe to **TikTok LIVE Studio API Signer** and copy the RapidAPI key required by OBS-Multi-RTMP's **LIVE Studio / Mobile** connections.
 
-**Steps 8–10 are optional:** they show the separate TikTok Stream Key Generator app for people who also use that app. The OBS settings paths are on the linked OBS setup page.
-
-Screenshots were captured on **22 November 2026**. Red rectangles mark the controls to use. Account images and API keys are hidden; app screenshots use temporary demo settings. RapidAPI may change its layout, prices, or limits, so check the details shown on your own screen.
+Screenshots were captured on **22 November 2026**. Red rectangles mark the controls to use. Account images and API keys are hidden. RapidAPI may change its layout, prices, or limits, so check the details shown on your own screen.
 
 If you lose your place, use these direct links:
 
@@ -15,8 +13,6 @@ If you lose your place, use these direct links:
 | Find the signer (step 3) | [API overview](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1) |
 | Choose or reopen a subscription (steps 4–5) | [Subscription plans](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/pricing) |
 | Run the sample and find your key (steps 6–7) | [Generate Frame Signature in Batch playground](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/playground/Generate%20Frame%20Signature%20in%20Batch) |
-| Configure the OBS plugin | [OBS key setup](Set-up-RapidAPI-in-OBS) |
-| Get the standalone app (optional steps 8–10) | [Latest app release](https://github.com/Loukious/TikTokStreamKeyGenerator/releases/latest) |
 
 ## 1. Open the signer page and sign up
 
@@ -88,33 +84,15 @@ In the panel that appeared after **Run**, click **Code snippet**, next to **Requ
 
 With **Target: Shell** and **Client: cURL**, find the line containing **x-rapidapi-key**. Select only the long key value after `x-rapidapi-key:` and copy it with **Ctrl+C** on Windows/Linux or **Command+C** on macOS. Leave out the header name, quotes, spaces, and the rest of the snippet. The red rectangle below marks the value to select.
 
-The screenshot hides the key. Copy the actual value from your own RapidAPI account. **X-RapidAPI-Host** is the API's hostname, not the key. The **Copy snippet** button copies the entire request, which cannot be pasted directly into the app's key field.
+The screenshot hides the key. Copy the actual value from your own RapidAPI account. **X-RapidAPI-Host** is the API's hostname, not the key. The **Copy snippet** button copies the entire request, so select and copy the key value itself.
 
 ![Code snippet after Run with only the API key value highlighted; the key is hidden](https://raw.githubusercontent.com/wiki/Loukious/obs-multi-rtmp/images/rapidapi/07-copy-api-key.png)
 
-## 8. Optional: Open the standalone app's settings
-
-Open **TikTok Stream Key Generator** and click **Settings** in the top toolbar. You can also press **Ctrl+,**.
-
-![App toolbar with Settings highlighted](https://raw.githubusercontent.com/wiki/Loukious/obs-multi-rtmp/images/rapidapi/08-open-app-settings.png)
-
-## 9. Optional: Paste the key into standalone Account settings
-
-Select the **Account** tab. Click the **RapidAPI Key** field and paste the key you copied. The app masks the value as you type. Use your RapidAPI key here, not your TikTok password or OBS stream key.
-
-![Account settings with the Account tab and RapidAPI Key field highlighted](https://raw.githubusercontent.com/wiki/Loukious/obs-multi-rtmp/images/rapidapi/09-paste-api-key.png)
-
-## 10. Optional: Save the key in the standalone app
-
-Click **Done**. Closing the Settings window saves the key. You can now continue with TikTok login and your normal stream setup.
-
-![Account settings with Done highlighted and a masked demo key in the field](https://raw.githubusercontent.com/wiki/Loukious/obs-multi-rtmp/images/rapidapi/10-save-api-key.png)
-
-## If the plugin or standalone app reports a key or subscription error
+## If your key or subscription does not work
 
 - Confirm that the key came from the same RapidAPI account/application that has access to **TikTok LIVE Studio API Signer**.
 - Check that step 5 completed and the subscription is active. Opening the pricing page alone does not subscribe you.
-- Copy the key again without the header name, quotes, or extra spaces, then save with **Apply** or **OK** in OBS, or **Done** in the standalone app.
-- If the request allowance or rate limit is exhausted, wait for its reset or choose a suitable plan. OBS displays **RapidAPI quota** below its key field after usage information is available; the standalone app displays it in Account settings.
+- Copy the key again without the header name, quotes, or extra spaces, and use the newly copied value.
+- If the request allowance or rate limit is exhausted, wait for its reset or choose a suitable plan.
 
 Keep your key private. Do not post it in the wiki, issues, screenshots, or chat messages. The signer subscription does not grant TikTok LIVE eligibility; your TikTok account still needs the required access.

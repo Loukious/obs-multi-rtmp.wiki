@@ -29,6 +29,4 @@ The **RapidAPI quota** bar below the key displays usage after a signer response 
 
 **TikTok — Streamlabs** uses a Streamlabs token. Choose **LIVE Studio / Mobile** when following the RapidAPI instructions here.
 
-The last three screenshots in [Get a RapidAPI key](Get-a-RapidAPI-key) show the separate TikTok Stream Key Generator app. Use the OBS paths above to configure this plugin.
-
 See the [plugin's usage instructions](https://github.com/Loukious/obs-multi-rtmp#how-to-use-it) for complete login, topic, game, and layout setup. Keep your key and TikTok cookies private.
